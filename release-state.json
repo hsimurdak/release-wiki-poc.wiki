@@ -2,7 +2,7 @@
   "current": {
     "number": 1,
     "base": "v1.0.0",
-    "head": "v1.1.0",
+    "head": "v1.2.0",
     "prs": [
       {
         "number": 1,
@@ -24,6 +24,27 @@
         "author": "Sam Ortega",
         "url": "https://github.com/hsimurdak/release-wiki-poc/pull/3",
         "first_on_stage": "v1.1.0"
+      },
+      {
+        "number": 4,
+        "title": "fix(auth): correct token expiry off-by-one",
+        "author": "Jordan Pike",
+        "url": "https://github.com/hsimurdak/release-wiki-poc/pull/4",
+        "first_on_stage": "v1.2.0"
+      },
+      {
+        "number": 5,
+        "title": "feat(orders): export orders as CSV",
+        "author": "Morgan Reyes",
+        "url": "https://github.com/hsimurdak/release-wiki-poc/pull/5",
+        "first_on_stage": "v1.2.0"
+      },
+      {
+        "number": 6,
+        "title": "chore(deps): bump date library to 3.2.0",
+        "author": "Avery Lane",
+        "url": "https://github.com/hsimurdak/release-wiki-poc/pull/6",
+        "first_on_stage": "v1.2.0"
       }
     ],
     "history": [
@@ -31,6 +52,11 @@
         "env": "stage",
         "tag": "v1.1.0",
         "at": "2026-11-12 20:27 UTC"
+      },
+      {
+        "env": "stage",
+        "tag": "v1.2.0",
+        "at": "2026-11-12 20:28 UTC"
       }
     ]
   },
