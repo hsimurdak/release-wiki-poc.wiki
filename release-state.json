@@ -2,9 +2,37 @@
   "current": {
     "number": 1,
     "base": "v1.0.0",
-    "head": null,
-    "prs": [],
-    "history": []
+    "head": "v1.1.0",
+    "prs": [
+      {
+        "number": 1,
+        "title": "feat(api): add /health endpoint",
+        "author": "Avery Lane",
+        "url": "https://github.com/hsimurdak/release-wiki-poc/pull/1",
+        "first_on_stage": "v1.1.0"
+      },
+      {
+        "number": 2,
+        "title": "fix(search): return empty list for blank query",
+        "author": "Jordan Pike",
+        "url": "https://github.com/hsimurdak/release-wiki-poc/pull/2",
+        "first_on_stage": "v1.1.0"
+      },
+      {
+        "number": 3,
+        "title": "feat(cart): add quantity selector",
+        "author": "Sam Ortega",
+        "url": "https://github.com/hsimurdak/release-wiki-poc/pull/3",
+        "first_on_stage": "v1.1.0"
+      }
+    ],
+    "history": [
+      {
+        "env": "stage",
+        "tag": "v1.1.0",
+        "at": "2026-11-12 20:27 UTC"
+      }
+    ]
   },
   "releases": []
 }
