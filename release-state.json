@@ -1,37 +1,9 @@
 {
   "current": {
-    "number": 1,
-    "base": "v1.0.0",
+    "number": 2,
+    "base": "v1.1.1",
     "head": "v1.2.0",
     "prs": [
-      {
-        "number": 1,
-        "title": "feat(api): add /health endpoint",
-        "author": "Avery Lane",
-        "url": "https://github.com/hsimurdak/release-wiki-poc/pull/1",
-        "first_on_stage": "v1.1.0"
-      },
-      {
-        "number": 2,
-        "title": "fix(search): return empty list for blank query",
-        "author": "Jordan Pike",
-        "url": "https://github.com/hsimurdak/release-wiki-poc/pull/2",
-        "first_on_stage": "v1.1.0"
-      },
-      {
-        "number": 3,
-        "title": "feat(cart): add quantity selector",
-        "author": "Sam Ortega",
-        "url": "https://github.com/hsimurdak/release-wiki-poc/pull/3",
-        "first_on_stage": "v1.1.0"
-      },
-      {
-        "number": 4,
-        "title": "fix(auth): correct token expiry off-by-one",
-        "author": "Jordan Pike",
-        "url": "https://github.com/hsimurdak/release-wiki-poc/pull/4",
-        "first_on_stage": "v1.2.0"
-      },
       {
         "number": 5,
         "title": "feat(orders): export orders as CSV",
@@ -50,15 +22,17 @@
     "history": [
       {
         "env": "stage",
-        "tag": "v1.1.0",
-        "at": "2026-11-12 20:27 UTC"
-      },
-      {
-        "env": "stage",
         "tag": "v1.2.0",
-        "at": "2026-11-12 20:28 UTC"
+        "at": "carried over"
       }
     ]
   },
-  "releases": []
+  "releases": [
+    {
+      "number": 1,
+      "base": "v1.0.0",
+      "head": "v1.1.1",
+      "prod_deployed_at": "2026-11-12 20:28 UTC"
+    }
+  ]
 }
